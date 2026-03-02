@@ -1,0 +1,18 @@
+{
+  "name": "booklove-android-shell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BookLove Android Capacitor WebView shell",
+  "scripts": {
+    "android": "npx cap sync android && npx cap run android",
+    "android:live": "npx cap sync android && npx cap run android -l --host=127.0.0.1",
+    "assets": "npx @capacitor/assets generate"
+  },
+  "dependencies": {
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/push-notifications": "^8.0.0"
+  }
+}

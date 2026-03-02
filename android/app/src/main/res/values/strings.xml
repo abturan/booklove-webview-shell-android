@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Book Love</string>
+    <string name="package_name">com.book.booklove</string>
+    <string name="custom_url_scheme">com.book.booklove</string>
+    <string name="facebook_app_id">1445883616968646</string>
+    <string name="facebook_client_token">fd4b3b208cddaba25a591627ddf94400</string>
+</resources>

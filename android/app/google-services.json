@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102112741212",
+    "project_id": "booklovefirebase",
+    "storage_bucket": "booklovefirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102112741212:android:64f2bce97de37ead616399",
+        "android_client_info": {
+          "package_name": "com.book.booklove"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2Q5FHNotw9irHv0YpAEEbUh1tY1jPPNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
